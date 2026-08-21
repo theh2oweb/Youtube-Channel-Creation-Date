@@ -12,12 +12,13 @@ This can, for example, help you decide to trust this channel or not.
 - Avoid Youtube API usage, only rely on channels webpages and parsing
 - Caches data locally using browser storage for faster loading
 
-## Improvement Ideas
+## Ideas
 
 - Supporting more YouTube page layouts
 - Supporting more languages
 - Providing a way for clearing cached channel data
 - Only match channels links with the textual channel name, not the image or icon
+- Increase consistency (yes, sometimes it just does not work until your refresh the page)
 
 ## Installation
 
